@@ -1,0 +1,2 @@
+# elbek-buxgalteriya
+dastur
